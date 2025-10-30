@@ -18,9 +18,12 @@ spring:
       value-serializer: org.apache.kafka.common.serialization.StringSerializer
 
 topics:
-  payment:
-    commands: payment.commands
-    replies: payment.replies
+  orders:
+    output: orders.input
+    events: orders.events
+  inventory:
+    commands: inventory.commands
+    replies: inventory.replies
 
 management:
   endpoints:
